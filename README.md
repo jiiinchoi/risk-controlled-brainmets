@@ -1,6 +1,6 @@
 # Risk-controlled brain metastasis segmentation with joint conformal risk training
 
-Code for the paper **"Risk-Controlled Brain Metastasis Segmentation with Joint Conformal Risk Training Across Multiple MRI Cohorts"** (MDPI *Diagnostics*, under review).
+Code for the paper **"Risk-Controlled Brain Metastasis Segmentation with Joint Conformal Risk Training Across Multiple MRI Cohorts"**.
 
 Class-wise conformal risk control (CRC) bounds the expected false-negative rate (FNR) of each tumor sub-region (NETC, SNFH, ET) on held-out patients. Applied after training, it often needs very low thresholds and produces large false-positive (FP) volumes. **J-CRT** (joint conformal risk training) fine-tunes one softmax network through a differentiable CRC threshold for every class, so that the thresholds calibrated afterwards give less FP volume at the same FNR target. The paper compares J-CRT with post-hoc CRC and with Independent CRT (one sigmoid network trained per class) on three brain metastasis MRI cohorts.
 
